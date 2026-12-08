@@ -7,7 +7,7 @@ PAC G-CNN predicts the HOMO and LUMO energies, the HOMO-LUMO gap (HL-gap), and t
   <img alt="PAC G-CNN: an input molecule, its PAC grid, and the predicted properties with the test RMSDs" src="docs/static/banner_light.svg">
 </picture>
 
-This repository contains the code and dataset for the manuscript *Advanced Machine Learning for Prediction of HOMO-LUMO Gaps and Heats of Formation* (under review) by Tri M. Nguyen and Thanh N. Truong.
+This repository contains the code and dataset for the manuscript *Advanced Machine Learning for Prediction of HOMO-LUMO Gaps and Heats of Formation for General Polycyclic Aromatic Compounds* (under review) by Tri M. Nguyen and Thanh N. Truong.
 
 ## The PAC grid
 
